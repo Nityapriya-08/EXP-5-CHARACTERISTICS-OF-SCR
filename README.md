@@ -40,31 +40,9 @@ Reference characteristic curve from the supplied lab record.
 7. Reverse the anode supply polarity and vary the reverse voltage in steps. Note the corresponding reverse current values.
 8. Plot the forward and reverse characteristics using the tabulated values and determine the SCR forward resistance from the graph.
 9. Repeat the procedure for another suitable gate current (for example, IG = 1.2 mA) and verify the characteristics.
-8. OBSERVATION / TABULATION
-Gate current, IG: 0.7 mA
-VAK (V)	IAK (mA)
-	
-	
-	
-	
-	
-	
-	
-	
-	
-	
-	
-	
-	
-	
-9. CALCULATIONS / GRAPH
-Forward breakover voltage, VBO = 11.5 V (from the recorded observation).
-Holding voltage, VH ≈ 0.72 V (from the recorded observation).
-Holding current, IH ≈ 12.4 mA (as recorded in the supplied observation/result).
-Forward resistance, RF = ΔVAK / ΔIAK, to be obtained from the slope of the appropriate portion of the plotted characteristic.
+<img width="980" height="212" alt="Screenshot 2026-12-12 132943" src="https://github.com/user-attachments/assets/50fb1582-330c-4e47-8c01-e827e1b14b66" />
+<img width="975" height="245" alt="Screenshot 2026-12-12 133002" src="https://github.com/user-attachments/assets/40aa3ccd-1dc4-4224-980b-b10c907012b4" />
+
 10. RESULT
 The V-I characteristics of the SCR have been studied and plotted.
-Forward breakover voltage, VBO = 11.5 V.
-Holding voltage, VH = 0.72 V.
-Holding current, IH = 12.4 mA.
 
